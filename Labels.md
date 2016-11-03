@@ -1,4 +1,4 @@
-**difficulty/newcomer** : This label means that this issue is there for a newcomer to solve, these issues are intentionally left untouched so that a newcomer would solve it, generally it is required that a person only solves one or at most two newcomer issues
+**difficulty/newcomer** : This label means that this issue is there for a newcomer to solve, these issues are generally intentionally left untouched so that a newcomer would solve it, generally it is required that a person only solves one or at most two newcomer issues.
 
 **difficulty/low** : It generally means that the task is simple and only little effort is required in solving the issue, it is not intentionally unsolved.
 
