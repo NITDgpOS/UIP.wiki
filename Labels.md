@@ -15,3 +15,9 @@
 **importance/medium** : TSIA
 
 **importance/high** : TSIA
+
+**process/wip** : This PR is still work in progress.
+
+**process/needs review** : This PR needs review.
+
+**process/approved**: This PR has been approved and needs to be merged.
