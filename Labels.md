@@ -8,7 +8,9 @@
 
 **status/needs design** : The issue is known and the solution to this issue is still being figured out, solutions to such issues must first be discussed before sending in a PR.
 
-**status/needs info** : The issue is till being figured out and sometimes the validity of the issue is in question. No PR is expected for this issue
+**status/needs info** : The issue is till being figured out and sometimes the validity of the issue is in question. No PR is expected for this issue.
+
+**status/blocked**: The issue/PR is blocked by another issue/PR which most likely precedes this issue/PR.
 
 **importance/low** : TSIA
 
