@@ -23,3 +23,5 @@
 **process/needs review** : This PR needs review.
 
 **process/approved**: This PR has been approved and needs to be merged.
+
+**area/GUI**: This issue deals with GUI and needs discussion.
