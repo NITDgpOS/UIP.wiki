@@ -1,4 +1,4 @@
-Welcome to the UIP wiki!
+
 `UIP` stands for `UIP is Pretty`
 
 
