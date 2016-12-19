@@ -1,12 +1,14 @@
 Welcome to the UIP wiki!
+`UIP` stands for `UIP is Pretty`
 
 
 Rules:
 ------
-> Run `coala` over your code.
-> Write unit tests for all your implementations. Then run `pytest` over your code.
-> Be sure to check that you have **100% code coverage** too. This could be checked by `pytest --cov`.
-> **Do not** write your own configuration for `pytest` with `pytest.ini` or `setup.cfg`.
+
+- Run `coala` over your code.
+- Write unit tests for all your implementations. Then run `pytest` over your code.
+- Be sure to check that you have **100% code coverage** too. This could be checked by `pytest --cov`.
+- **Do not** write your own configuration for `pytest` with `pytest.ini` or `setup.cfg`.
 
 Python Style Guide:
 -------------------
